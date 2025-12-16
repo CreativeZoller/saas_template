@@ -41,8 +41,8 @@ The goal is to give a solid, realistic base for simple Saas.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Rovis91/saas-builder.git
-cd saas-builder
+git clone https://github.com/CreativeZoller/saas_template
+cd saas_template
 npm install
 ```
 
